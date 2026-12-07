@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Local stores
+.qdrant_storage/
+.phoenix_storage/
+data/transcripts/*.json
+!data/transcripts/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log

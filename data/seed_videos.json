@@ -1,0 +1,177 @@
+[
+  {
+    "video_id": "zjkBMFhNj_g",
+    "episode_title": "Intro to Large Language Models",
+    "channel_name": "Andrej Karpathy",
+    "published_year": 2023,
+    "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g"
+  },
+  {
+    "video_id": "kCc8FmEb1nY",
+    "episode_title": "Let's build GPT: from scratch, in code, spelled out.",
+    "channel_name": "Andrej Karpathy",
+    "published_year": 2023,
+    "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+  },
+  {
+    "video_id": "zduSFxRajkE",
+    "episode_title": "Let's build the GPT Tokenizer",
+    "channel_name": "Andrej Karpathy",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=zduSFxRajkE"
+  },
+  {
+    "video_id": "l8pRSuU81PU",
+    "episode_title": "Let's reproduce GPT-2 (124M)",
+    "channel_name": "Andrej Karpathy",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=l8pRSuU81PU"
+  },
+  {
+    "video_id": "7xTGNNLPyMI",
+    "episode_title": "Deep Dive into LLMs like ChatGPT",
+    "channel_name": "Andrej Karpathy",
+    "published_year": 2025,
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+  },
+  {
+    "video_id": "wjZofJX0v4M",
+    "episode_title": "But what is a GPT? Visual intro to transformers (Ch 5, Deep Learning)",
+    "channel_name": "3Blue1Brown",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=wjZofJX0v4M"
+  },
+  {
+    "video_id": "eMlx5fFNoYc",
+    "episode_title": "Attention in transformers, visually explained (Ch 6, Deep Learning)",
+    "channel_name": "3Blue1Brown",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=eMlx5fFNoYc"
+  },
+  {
+    "video_id": "9-Jl0dxWQs8",
+    "episode_title": "How might LLMs store facts (Ch 7, Deep Learning)",
+    "channel_name": "3Blue1Brown",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8"
+  },
+  {
+    "video_id": "aircAruvnKk",
+    "episode_title": "But what is a neural network? (Ch 1, Deep Learning)",
+    "channel_name": "3Blue1Brown",
+    "published_year": 2017,
+    "url": "https://www.youtube.com/watch?v=aircAruvnKk"
+  },
+  {
+    "video_id": "qCbfTN-caFI",
+    "episode_title": "Y Combinator — How to Start a Startup (Lecture 1, Sam Altman & Dustin Moskovitz)",
+    "channel_name": "Y Combinator",
+    "published_year": 2014,
+    "url": "https://www.youtube.com/watch?v=qCbfTN-caFI"
+  },
+  {
+    "video_id": "CBYhVcO4WgI",
+    "episode_title": "Y Combinator — Before the Startup (Paul Graham)",
+    "channel_name": "Y Combinator",
+    "published_year": 2014,
+    "url": "https://www.youtube.com/watch?v=CBYhVcO4WgI"
+  },
+  {
+    "video_id": "yP176MBG9Tk",
+    "episode_title": "Y Combinator — How to Build Products Users Love (Kevin Hale)",
+    "channel_name": "Y Combinator",
+    "published_year": 2017,
+    "url": "https://www.youtube.com/watch?v=yP176MBG9Tk"
+  },
+  {
+    "video_id": "0lJKucu6HJc",
+    "episode_title": "Y Combinator — How to Get Startup Ideas (Jared Friedman)",
+    "channel_name": "Y Combinator",
+    "published_year": 2018,
+    "url": "https://www.youtube.com/watch?v=0lJKucu6HJc"
+  },
+  {
+    "video_id": "xp-9HfTk9kE",
+    "episode_title": "Startup School — The Real Reason Startups Win (Michael Seibel)",
+    "channel_name": "Y Combinator",
+    "published_year": 2023,
+    "url": "https://www.youtube.com/watch?v=xp-9HfTk9kE"
+  },
+  {
+    "video_id": "5qap5aO4i9A",
+    "episode_title": "Andrej Karpathy: Tesla AI, Self-Driving, Optimus, Aliens, and AGI",
+    "channel_name": "Lex Fridman Podcast",
+    "published_year": 2022,
+    "url": "https://www.youtube.com/watch?v=5qap5aO4i9A"
+  },
+  {
+    "video_id": "cdiD-9MMpb0",
+    "episode_title": "Andrej Karpathy: Software Is Changing (Again) — YC AI Startup School",
+    "channel_name": "Y Combinator",
+    "published_year": 2025,
+    "url": "https://www.youtube.com/watch?v=cdiD-9MMpb0"
+  },
+  {
+    "video_id": "Yf1o0TQzry8",
+    "episode_title": "Jensen Huang: NVIDIA CEO on the Future of AI, GPUs, and the Next Industrial Revolution",
+    "channel_name": "Acquired",
+    "published_year": 2023,
+    "url": "https://www.youtube.com/watch?v=Yf1o0TQzry8"
+  },
+  {
+    "video_id": "ugBBrQ4VSPo",
+    "episode_title": "Mark Zuckerberg: First Interview in the Metaverse",
+    "channel_name": "Lex Fridman Podcast",
+    "published_year": 2023,
+    "url": "https://www.youtube.com/watch?v=ugBBrQ4VSPo"
+  },
+  {
+    "video_id": "jvqFAi7vkBc",
+    "episode_title": "Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya, Power & AGI",
+    "channel_name": "Lex Fridman Podcast",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=jvqFAi7vkBc"
+  },
+  {
+    "video_id": "qTogNUV3CAI",
+    "episode_title": "Demis Hassabis: Google DeepMind, AI, and the Future",
+    "channel_name": "Lex Fridman Podcast",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=qTogNUV3CAI"
+  },
+  {
+    "video_id": "Nlkk3glap_U",
+    "episode_title": "Yann LeCun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI",
+    "channel_name": "Lex Fridman Podcast",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=Nlkk3glap_U"
+  },
+  {
+    "video_id": "ugvHCXCOmm4",
+    "episode_title": "Dario Amodei: Anthropic CEO on Claude, AGI & the Future of AI & Humanity",
+    "channel_name": "Lex Fridman Podcast",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=ugvHCXCOmm4"
+  },
+  {
+    "video_id": "nQEjZADEo3g",
+    "episode_title": "Nvidia: The GPU Company (1993-2006)",
+    "channel_name": "Acquired",
+    "published_year": 2022,
+    "url": "https://www.youtube.com/watch?v=nQEjZADEo3g"
+  },
+  {
+    "video_id": "0mNUQ5RiGfU",
+    "episode_title": "TSMC: The Most Important Company in the World",
+    "channel_name": "Acquired",
+    "published_year": 2021,
+    "url": "https://www.youtube.com/watch?v=0mNUQ5RiGfU"
+  },
+  {
+    "video_id": "u321m25rKXc",
+    "episode_title": "Visualizing transformers and attention — TNG Big Tech Day '24",
+    "channel_name": "3Blue1Brown",
+    "published_year": 2024,
+    "url": "https://www.youtube.com/watch?v=u321m25rKXc"
+  }
+]

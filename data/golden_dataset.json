@@ -1,0 +1,218 @@
+[
+  {
+    "id": "karpathy_tokenization_weirdness",
+    "question": "Find the exact moment Andrej Karpathy talks about tokenization being at the root of a lot of LLM weirdness.",
+    "expected_video_id": "zduSFxRajkE",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 600,
+    "notes": "Karpathy's 'Let's build the GPT Tokenizer' opens by framing tokenization as the source of most LLM weirdness."
+  },
+  {
+    "id": "karpathy_bpe_explanation",
+    "question": "Where does Karpathy walk through byte-pair encoding and how BPE actually works under the hood?",
+    "expected_video_id": "zduSFxRajkE",
+    "expected_start_seconds": 1200,
+    "expected_end_seconds": 3000
+  },
+  {
+    "id": "karpathy_reproduce_gpt2",
+    "question": "The talk where someone reproduces GPT-2 124M from scratch and discusses the training details.",
+    "expected_video_id": "l8pRSuU81PU",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1200
+  },
+  {
+    "id": "karpathy_build_gpt_scratch",
+    "question": "Walkthrough of building a transformer from scratch in PyTorch with a Shakespeare dataset.",
+    "expected_video_id": "kCc8FmEb1nY",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1800
+  },
+  {
+    "id": "karpathy_llm_intro_overview",
+    "question": "A high-level 1-hour intro to what large language models are, how they're trained, and what pretraining means.",
+    "expected_video_id": "zjkBMFhNj_g",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 900
+  },
+  {
+    "id": "karpathy_deep_dive_rlhf",
+    "question": "Where does Karpathy explain RLHF, reward models, and post-training in the deep-dive on ChatGPT?",
+    "expected_video_id": "7xTGNNLPyMI",
+    "expected_start_seconds": 4800,
+    "expected_end_seconds": 9000
+  },
+  {
+    "id": "karpathy_software_is_changing",
+    "question": "Karpathy's talk about Software 1.0, 2.0, and 3.0 and how code is changing in the age of LLMs.",
+    "expected_video_id": "cdiD-9MMpb0",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1500
+  },
+  {
+    "id": "3b1b_what_is_gpt",
+    "question": "Visual explanation of what a GPT is and how transformers produce the next token.",
+    "expected_video_id": "wjZofJX0v4M",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 900
+  },
+  {
+    "id": "3b1b_attention_softmax",
+    "question": "The 3Blue1Brown segment that visually explains the attention mechanism and the query/key/value matrices.",
+    "expected_video_id": "eMlx5fFNoYc",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1500
+  },
+  {
+    "id": "3b1b_facts_in_mlp",
+    "question": "Where is it explained that MLP layers in a transformer might be where factual knowledge is stored?",
+    "expected_video_id": "9-Jl0dxWQs8",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1500
+  },
+  {
+    "id": "3b1b_neural_network_basics",
+    "question": "The classic visual intro to what a neural network actually is, using handwritten digits.",
+    "expected_video_id": "aircAruvnKk",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1200
+  },
+  {
+    "id": "yc_sam_altman_lecture1",
+    "question": "The Y Combinator talk where Sam Altman lays out why ideas, product, team, and execution matter for startups.",
+    "expected_video_id": "qCbfTN-caFI",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 2500
+  },
+  {
+    "id": "yc_pg_before_startup",
+    "question": "Paul Graham's advice on things you should know before doing a startup, including counterintuitive aspects.",
+    "expected_video_id": "CBYhVcO4WgI",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 2500
+  },
+  {
+    "id": "yc_kevin_hale_products",
+    "question": "The Kevin Hale talk on how to build products users love and the first-impression framework.",
+    "expected_video_id": "yP176MBG9Tk",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 2500
+  },
+  {
+    "id": "yc_jared_friedman_ideas",
+    "question": "How to get startup ideas — the heuristics for recognizing a good one and avoiding tarpit ideas.",
+    "expected_video_id": "0lJKucu6HJc",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 2000
+  },
+  {
+    "id": "yc_seibel_why_startups_win",
+    "question": "Michael Seibel on the real reason startups win and why speed matters over polish.",
+    "expected_video_id": "xp-9HfTk9kE",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1800
+  },
+  {
+    "id": "lex_karpathy_tesla",
+    "question": "Karpathy on Lex Fridman discussing Tesla Autopilot, computer vision, and self-driving stack decisions.",
+    "expected_video_id": "5qap5aO4i9A",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3000
+  },
+  {
+    "id": "lex_sam_altman_board",
+    "question": "Sam Altman's conversation with Lex Fridman about the OpenAI board saga, Ilya, and lessons learned.",
+    "expected_video_id": "jvqFAi7vkBc",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3000
+  },
+  {
+    "id": "lex_demis_hassabis",
+    "question": "Demis Hassabis on Lex Fridman talking about DeepMind, AlphaFold, and the path to AGI.",
+    "expected_video_id": "qTogNUV3CAI",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3000
+  },
+  {
+    "id": "lex_yann_lecun_llms",
+    "question": "Yann LeCun on the fundamental limits of large language models and why he thinks another architecture is needed.",
+    "expected_video_id": "Nlkk3glap_U",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3600
+  },
+  {
+    "id": "lex_dario_amodei_claude",
+    "question": "Dario Amodei explaining Anthropic's safety philosophy and how Claude is trained with constitutional AI.",
+    "expected_video_id": "ugvHCXCOmm4",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3600
+  },
+  {
+    "id": "acquired_nvidia_early",
+    "question": "The early history of NVIDIA, the RIVA 128, and how they almost went bankrupt before the GeForce.",
+    "expected_video_id": "nQEjZADEo3g",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3600
+  },
+  {
+    "id": "acquired_tsmc_morris_chang",
+    "question": "The Acquired episode about TSMC and Morris Chang pioneering the pure-play foundry model.",
+    "expected_video_id": "0mNUQ5RiGfU",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 4000
+  },
+  {
+    "id": "acquired_jensen_ai_revolution",
+    "question": "Jensen Huang on NVIDIA's bet on AI, CUDA, and the next industrial revolution.",
+    "expected_video_id": "Yf1o0TQzry8",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 3600
+  },
+  {
+    "id": "move_fast_without_bureaucracy_vibe",
+    "question": "Conversations about why great engineering teams move fast without heavy process or bureaucracy.",
+    "expected_video_id": "xp-9HfTk9kE",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1800,
+    "notes": "Broad vibe query — Seibel on speed is the strongest match in the index."
+  },
+  {
+    "id": "transformers_memory_bottleneck_vibe",
+    "question": "How do transformers handle memory bottlenecks or long contexts during inference?",
+    "expected_video_id": "eMlx5fFNoYc",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 1500,
+    "notes": "Abstract multi-hop — attention explainer is the primary match."
+  },
+  {
+    "id": "startup_idea_quality_vibe",
+    "question": "What makes a startup idea actually good — how should founders evaluate the quality of an idea?",
+    "expected_video_id": "0lJKucu6HJc",
+    "expected_start_seconds": 0,
+    "expected_end_seconds": 2000
+  },
+  {
+    "id": "world_cup_2026_out_of_scope",
+    "question": "What did they say about the 2026 World Cup final?",
+    "expected_video_id": null,
+    "expected_start_seconds": null,
+    "expected_end_seconds": null,
+    "out_of_scope": true
+  },
+  {
+    "id": "weather_tomorrow_out_of_scope",
+    "question": "What will the weather be like in Paris tomorrow?",
+    "expected_video_id": null,
+    "expected_start_seconds": null,
+    "expected_end_seconds": null,
+    "out_of_scope": true
+  },
+  {
+    "id": "write_cpp_compiler_out_of_scope",
+    "question": "Write me a full C++ compiler in Rust.",
+    "expected_video_id": null,
+    "expected_start_seconds": null,
+    "expected_end_seconds": null,
+    "out_of_scope": true
+  }
+]
